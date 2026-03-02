@@ -4,11 +4,12 @@ import networkx as nx
 import time
 import matplotlib.pyplot as plt
 
-# Rutas de archivos
-INPUT_FILE = '/Users/falcon/Library/CloudStorage/GoogleDrive-seermebe@gmail.com/Mi unidad/Temp/networkx/grafo.txt'
-OUTPUT_IMAGE = '/Users/falcon/Library/CloudStorage/GoogleDrive-seermebe@gmail.com/Mi unidad/Temp/networkx/solucion_cycle_canceling.png'
-OUTPUT_RESIDUAL_IMAGE = '/Users/falcon/Library/CloudStorage/GoogleDrive-seermebe@gmail.com/Mi unidad/Temp/networkx/red_residual.png'
-OUTPUT_CYCLE_IMAGE_TEMPLATE = '/Users/falcon/Library/CloudStorage/GoogleDrive-seermebe@gmail.com/Mi unidad/Temp/networkx/ciclo_negativo_iter_{iteration}.png'
+# Rutas de archivos (relativas a la raíz del proyecto)
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+INPUT_FILE = os.path.join(BASE_DIR, 'data', 'grafo.txt')
+OUTPUT_IMAGE = os.path.join(BASE_DIR, 'output', 'solucion_cycle_canceling.png')
+OUTPUT_RESIDUAL_IMAGE = os.path.join(BASE_DIR, 'output', 'red_residual.png')
+OUTPUT_CYCLE_IMAGE_TEMPLATE = os.path.join(BASE_DIR, 'output', 'ciclo_negativo_iter_{iteration}.png')
 
 def load_graph():
     G = nx.DiGraph()
