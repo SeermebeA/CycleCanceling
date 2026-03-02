@@ -49,13 +49,14 @@ El proceso de optimización se completó con éxito, reduciendo el costo del flu
 
 ## Visualizaciones por Iteración
 
-````carousel
+### 1. Ciclo Negativo Detectado (Iteración 1)
 ![Visualización del primer Ciclo Negativo detectado](ciclo_negativo_iter_1.png)
-<!-- slide -->
+
+### 2. Red Residual Final
 ![Estado final de la Red Residual sin ciclos negativos](red_residual.png)
-<!-- slide -->
+
+### 3. Solución Óptima Final
 ![Mapa del grafo original con la Solución Óptima Final](solucion_cycle_canceling.png)
-````
 
 ### Detalles de la Optimización
 El algoritmo detectó el siguiente ciclo negativo:
